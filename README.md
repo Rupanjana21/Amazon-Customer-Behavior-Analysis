@@ -121,6 +121,11 @@ The project provides:
 
 ![Amazon Customer Behavior Analysis Dashboard](customer_dashboard.png)
 
+## Contributors
+
+- **Rupanjana Bhunia** ([@Rupanjana21](https://github.com/Rupanjana21)) – Data cleaning, EDA, dashboard creation
+- **Aprajita** ([@rajaprajita](https://github.com/rajaprajita)) – Analysis review, documentation updates, and repository collaboration
+
 ## Conclusion
 
 This project provides an understanding of customer shopping behavior through survey data analysis. It demonstrates how Python and data visualization techniques can be used to explore purchasing patterns, understand customer preferences and identify meaningful insights from customer data.
